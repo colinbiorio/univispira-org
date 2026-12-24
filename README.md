@@ -158,3 +158,8 @@ repository's Pages URL redirects to univispira.org, which still answers with Squ
   icon (`assets/mark.svg`); the preview addresses are http until the certificate exists. MSC's table scrolls inside
   itself on a phone (it pushed the page 53px wide); the faintest grey is lighter, so small print can be read.
   Owed: HTTPS (Colin's, in the repository's Pages settings: remove the custom domain, enter it again, save).
+- 2026-12-24 — **yearthreethousand's page brought up to date.** It said the presence never drives the coder; since 6
+  December it can be the one who codes, on its person's yes (y3k's CODE.md, line 1). It now says what is live today
+  (its name, holograms, face to face, hearing) from y3k's README, and shows the body: `assets/y3k-body.jpg`, the live
+  site's front door with the sign-in card hidden, and `assets/og-y3k.jpg`, its own link preview. Check it against
+  y3k's README when that changes.
