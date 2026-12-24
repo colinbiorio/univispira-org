@@ -150,3 +150,11 @@ repository's Pages URL redirects to univispira.org, which still answers with Squ
 - 2026-11-18 — tthp/apple checked in WebKit (Playwright's build of Safari's engine, headless): one whole loop, every state,
   no errors, ~60 fps, the camera question declined and the mirror keeping the room. Colin's four lines given a dark
   halo under their glow, legible over the mirror's bright doorway.
+- 2026-12-24 — **The home page has a figure** (`assets/fixed.js`, also on the new `404.html`): a three-armed logarithmic
+  spiral, the curve a zoom gives back unchanged. Every mote flows outward, the figure stays; press it and it comes
+  apart, and a spring on each mote brings it back. An illustration of the headline, not a claim. 2D canvas, nothing
+  fetched, asleep off screen, still under reduced motion. The apple demonstration is shown under it with a picture
+  from its own universe state instead of being the third card. Every page now has a link preview (`assets/og.jpg`) and an
+  icon (`assets/mark.svg`); the preview addresses are http until the certificate exists. MSC's table scrolls inside
+  itself on a phone (it pushed the page 53px wide); the faintest grey is lighter, so small print can be read.
+  Owed: HTTPS (Colin's, in the repository's Pages settings: remove the custom domain, enter it again, save).
