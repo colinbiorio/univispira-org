@@ -112,6 +112,10 @@ repository's Pages URL redirects to univispira.org, which still answers with Squ
   available from each"): every page's nav ends in Travel, which opens `assets/travel.js`, the same file as
   yearthreethousand's `src/travel.js` and airden's `mind/public/travel.js` (change it in all three): the
   three places on a line, this one "you are here", the other two in a new tab.
+- 2026-12-27 — **Travel is Orion's Belt** (Colin's ask; the same file on all three sites). Three bright stars over a
+  dim Milky Way are airden, univispira (the heart) and yearthreethousand; the pointer is a small black hole that bends
+  their light; a star is flown into and asks before you leave. The nav's Travel wears the belt as a hairline engraving
+  (`beltIcon`). This site is linked by http in it until HTTPS works here; then change `PLACES` in all three.
 - 2026-11-18 — BHOT renamed TTHP, The Theory of the Holographic Principle, on Colin's word ("borrowing
   TTLE's TT as a parallel"). The page moved to tthp/; bhot/ is now a redirect there (meta refresh,
   canonical, noindex), so old links still arrive. Every page's menu and every mention changed; the TTHP
